@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Registration Form - Shahed Abu Sahloul</title>
+</head>
+<body>
+
+    <h1>Student Registration</h1>
+
+    <form action="/register" method="POST" enctype="multipart/form-data">
+
+        <fieldset>
+            <legend>Personal Info</legend>
+
+            <label for="fullname">Full Name:</label><br>
+            <input type="text" id="fullname" name="fullname" required minlength="3" maxlength="50"><br><br>
+
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email" required><br><br>
+
+            <label for="password">Password:</label><br>
+            <input type="password" id="password" name="password" required minlength="8"><br><br>
+
+            <label for="phone">Phone:</label><br>
+            <input type="tel" id="phone" name="phone" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}" title="Format: 059-123-4567"><br><br>
+
+            <label for="dob">Date of Birth:</label><br>
+            <input type="date" id="dob" name="dob" required><br><br>
+
+            <p>Gender:</p>
+            <input type="radio" id="male" name="gender" value="male" required>
+            <label for="male">Male</label>
+            <input type="radio" id="female" name="gender" value="female">
+            <label for="female">Female</label>
+        </fieldset>
+
+        <fieldset>
+            <legend>Academic Info</legend>
+
+            <label for="major">Major:</label><br>
+            <select id="major" name="major" required>
+                <option value="">-- Select Major --</option>
+                <option value="cs">Computer Science</option>
+                <option value="it">Information Technology</option>
+                <option value="is">Intelligent Systems</option>
+                <option value="mis">Management Info Systems</option>
+            </select><br><br>
+
+            <label for="level">Skill Level (1-10):</label><br>
+            <input type="range" id="level" name="level" min="1" max="10" value="5"><br><br>
+
+            <label for="photo">Profile Photo:</label><br>
+            <input type="file" id="photo" name="photo" accept="image/*">
+        </fieldset>
+
+        <fieldset>
+            <legend>Additional</legend>
+
+            <label for="bio">Tell us about yourself:</label><br>
+            <textarea id="bio" name="bio" rows="4" cols="50" maxlength="300"></textarea><br><br>
+
+            <input type="checkbox" id="newsletter" name="newsletter">
+            <label for="newsletter">Subscribe to newsletter</label><br>
+
+            <input type="checkbox" id="terms" name="terms" required>
+            <label for="terms">I agree to Terms and Conditions</label>
+        </fieldset>
+
+        <br>
+        <button type="submit">Register</button>
+        <button type="reset">Clear Form</button>
+
+    </form>
+
+</body>
+</html>
